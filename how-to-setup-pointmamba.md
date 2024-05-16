@@ -4,8 +4,7 @@
 2. $ conda activate pointmamba
 3. $ ./install.cmd
 4. 学習データ(ShapeNet55)をダウンロード
- 　https://drive.google.com/file/d/1jUB5yD7DP97-EqqU2A9mmr61JpNwZBVK/view?pli=1
-   - ダウンロードしたデータを解凍してプロジェクトフォルダにdataを準備する
+   - 下記URLに参照しながら、プロジェクトフォルダにdataを準備する
    - データ準備はここ参照：　https://github.com/n-eisei/PointMamba/blob/main/DATASET.md
 5. $ CUDA_VISIBLE_DEVICES=0 python main.py --config cfgs/pretrain.yaml --exp_name mypj_exp_name
 
