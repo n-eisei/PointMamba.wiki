@@ -10,7 +10,7 @@
    - データ準備はここ参照：　https://github.com/n-eisei/PointMamba/blob/main/DATASET.md
 5. $ CUDA_VISIBLE_DEVICES=0 python main.py --config cfgs/pretrain.yaml --exp_name mypj_exp_name
 
-※　注意： ステップ3,5を実行する前に、"conda activate pointmamba"コマンドでpython開発環境に入っていることを確認すること。
+※　注意： ステップ3,5を実行する前に、"conda activate pointmamba"コマンドでpython開発環境に入っていること。
 
 # install.cmdの内容
 
