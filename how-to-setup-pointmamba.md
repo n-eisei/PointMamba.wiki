@@ -1,5 +1,7 @@
 # ステップ
 
+前提：ホストマシンにCUDA nvidiaドライバとcondaがインストール済。
+
 1. $ conda create -n pointmamba python=3.9 cudatoolkit=11.7
 2. $ conda activate pointmamba
 3. $ ./install.cmd
