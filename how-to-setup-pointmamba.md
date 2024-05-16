@@ -3,14 +3,14 @@
 1. $ conda create -n pointmamba python=3.9 cudatoolkit=11.7
 2. $ conda activate pointmamba
 3. $ ./install.cmd
-4. 学習データ(ShapeNet55)をダウンロード
+4. 学習データをダウンロード
    - 下記URLに参照しながら、プロジェクトフォルダにdataを準備する
    - データ準備はここ参照：　https://github.com/n-eisei/PointMamba/blob/main/DATASET.md
 5. $ CUDA_VISIBLE_DEVICES=0 python main.py --config cfgs/pretrain.yaml --exp_name mypj_exp_name
 
 ※　注意： ステップ3,5を実行する前に、"conda activate pointmamba"コマンドでpython開発環境に入っていることを確認すること。
 
-# install.cmd内容
+# install.cmdの内容
 
 ```
 pip install torch==1.13.1+cu117 torchvision==0.14.1+cu117 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu117
